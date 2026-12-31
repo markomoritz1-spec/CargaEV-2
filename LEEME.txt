@@ -1,0 +1,18 @@
+CargaEV 2.0 — prototipo Android/PWA
+
+CONTENIDO
+- index.html: aplicación principal.
+- manifest.webmanifest y sw.js: base para instalar como PWA.
+- icon.svg: icono.
+
+PRUEBA RÁPIDA
+1. Abre index.html en Chrome para probar las funciones básicas.
+2. Para instalarla como aplicación PWA, publica esta carpeta en un alojamiento HTTPS y abre la URL con Chrome Android.
+3. En Chrome: menú ⋮ > Añadir a pantalla de inicio / Instalar aplicación.
+
+IMPORTANTE
+- La planificación de rutas consulta Nominatim y OSRM; requiere Internet y está sujeta a sus políticas y límites de uso. No es un servicio comercial con garantía.
+- El mapa de cargadores se enlaza/embebe desde Open Charge Map. Los datos no garantizan disponibilidad en tiempo real.
+- El consumo se estima con el valor editable del perfil; no incluye todavía clima, desnivel, velocidad ni tráfico.
+- El modo OBD2 está preparado como siguiente fase, pero todavía no se conecta a ningún adaptador.
+- No es todavía un APK nativo ni una app Android Auto. La conexión OBD2 y Android Auto requieren desarrollo nativo y pruebas con el vehículo.
