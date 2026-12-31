@@ -1,7 +1,12 @@
-CargaEV 2.1 · Vista previa
-- Ruta real dibujada sobre OpenStreetMap.
-- Búsqueda de localidad, código postal o dirección.
-- Consulta de posibles cargadores cercanos a la ruta con datos de OpenStreetMap.
-- Preferencia de recarga rápida, lenta o equilibrada y objetivo de batería al llegar.
-- Duración expresada en horas y minutos.
-Avisos: prototipo experimental. Servicios públicos sujetos a límites y disponibilidad. Los datos de cargadores pueden estar incompletos o desactualizados; no se garantiza potencia, conectores, precio ni disponibilidad. Los cálculos de consumo y carga son orientativos. No hay integración OBD2 ni datos en tiempo real.
+CargaEV 2.2 · versión de prueba
+
+Novedades:
+- Mapa de ruta más alto.
+- Vista inicial despejada: hasta cinco posibles cargadores.
+- Botón para ver todos los cargadores detectados.
+- Botón para ampliar el mapa.
+- Detalles del recorrido ocultos hasta solicitarlos.
+
+Actualización: descomprime el ZIP y sube/sustituye los cinco archivos de la carpeta CargaEV_2.2 en la raíz del repositorio CargaEV-2. Después espera a GitHub Pages. Si ves la versión anterior, añade ?v=22 a la dirección o usa una pestaña privada.
+
+Limitaciones: prototipo web; batería manual, sin OBD2. Rutas y cargadores dependen de servicios públicos y datos comunitarios. No se confirma disponibilidad, precio ni compatibilidad. Estimaciones sin desnivel, temperatura, tráfico, velocidad ni climatización. Sin seguimiento fiable en segundo plano.
