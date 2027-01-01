@@ -1,12 +1,9 @@
-CargaEV 2.8 · Cabecera de navegación minimizable
+CargaEV 2.9 · Rutas alternativas
 
-Novedades:
-- La tarjeta superior de navegación ahora puede minimizarse y ampliarse.
-- En modo minimizado queda una pequeña cabecera «CargaEV · Navegación» con un control para desplegarla.
-- El panel de próxima maniobra mantiene sus propios tres estados (completo, compacto y oculto).
-- Los controles GPS y volver a planificación permanecen dentro del panel desplegable.
+NOVEDAD:
+- Compara hasta tres rutas si OSRM devuelve alternativas.
+- Permite seleccionar una ruta y actualiza mapa, distancia, tiempo, consumo, batería y recomendación de recarga.
 
-Limitaciones:
-- La navegación sigue siendo experimental y depende del GPS y del servicio de rutas.
-- No incluye voz, recálculo por desvío ni tráfico en tiempo real.
-- No manipular el móvil mientras se conduce.
+IMPORTANTE:
+Las alternativas no incluyen tráfico en tiempo real. OSRM no informa de accidentes, retenciones ni obras en esta versión. No utilices CargaEV como sustituto de un navegador homologado ni manipules el móvil mientras conduces.
+Los cargadores se consultan mediante datos comunitarios de OpenStreetMap; confirma siempre conectores, potencia, precio y disponibilidad.
