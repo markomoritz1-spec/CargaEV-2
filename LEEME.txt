@@ -1,10 +1,8 @@
-CargaEV 2.3 - prototipo de modo navegacion
+CargaEV 2.3.1 - correccion de boton volver
 
-Novedad:
-- Tras calcular una ruta aparece el boton Iniciar viaje.
-- Al pulsarlo, el mapa ocupa toda la pantalla y muestra un panel compacto con distancia, duracion y bateria estimada.
-- Volver a planificacion devuelve la vista anterior.
+Correccion:
+- El boton «Volver a planificacion» ahora usa un listener delegado para responder aunque el panel de navegacion se inserte despues del codigo de inicializacion.
+- Se conserva el resto de funciones de CargaEV 2.3.
 
-Importante:
-Este modo es una presentacion de ruta a pantalla completa. Todavia NO ofrece seguimiento GPS continuo, instrucciones giro a giro, avisos por voz ni trafico en tiempo real. Esas funciones quedan para fases posteriores.
-Los datos de rutas y cargadores siguen dependiendo de servicios publicos y datos comunitarios.
+Nota:
+Sigue siendo un modo de mapa a pantalla completa, no navegacion GPS giro a giro ni seguimiento en segundo plano.
