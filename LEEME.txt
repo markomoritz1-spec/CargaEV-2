@@ -1,12 +1,10 @@
-CargaEV 2.2 · versión de prueba
+CargaEV 2.3 - prototipo de modo navegacion
 
-Novedades:
-- Mapa de ruta más alto.
-- Vista inicial despejada: hasta cinco posibles cargadores.
-- Botón para ver todos los cargadores detectados.
-- Botón para ampliar el mapa.
-- Detalles del recorrido ocultos hasta solicitarlos.
+Novedad:
+- Tras calcular una ruta aparece el boton Iniciar viaje.
+- Al pulsarlo, el mapa ocupa toda la pantalla y muestra un panel compacto con distancia, duracion y bateria estimada.
+- Volver a planificacion devuelve la vista anterior.
 
-Actualización: descomprime el ZIP y sube/sustituye los cinco archivos de la carpeta CargaEV_2.2 en la raíz del repositorio CargaEV-2. Después espera a GitHub Pages. Si ves la versión anterior, añade ?v=22 a la dirección o usa una pestaña privada.
-
-Limitaciones: prototipo web; batería manual, sin OBD2. Rutas y cargadores dependen de servicios públicos y datos comunitarios. No se confirma disponibilidad, precio ni compatibilidad. Estimaciones sin desnivel, temperatura, tráfico, velocidad ni climatización. Sin seguimiento fiable en segundo plano.
+Importante:
+Este modo es una presentacion de ruta a pantalla completa. Todavia NO ofrece seguimiento GPS continuo, instrucciones giro a giro, avisos por voz ni trafico en tiempo real. Esas funciones quedan para fases posteriores.
+Los datos de rutas y cargadores siguen dependiendo de servicios publicos y datos comunitarios.
