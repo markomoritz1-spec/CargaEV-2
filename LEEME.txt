@@ -1,9 +1,13 @@
-CargaEV 2.9 · Rutas alternativas
+CargaEV 3.0 · Recomendación inteligente de rutas
 
-NOVEDAD:
-- Compara hasta tres rutas si OSRM devuelve alternativas.
-- Permite seleccionar una ruta y actualiza mapa, distancia, tiempo, consumo, batería y recomendación de recarga.
+NOVEDADES:
+- Compara hasta tres rutas si el servicio OSRM devuelve alternativas.
+- Selecciona automáticamente la ruta más equilibrada: 60% tiempo estimado y 40% distancia.
+- Identifica la opción más rápida y la más corta.
+- Si dos rutas son muy parecidas, indica que no hay una ventaja significativa.
+- Puedes elegir manualmente cualquier alternativa; el mapa, el consumo, la batería y la recomendación de recarga se actualizan.
 
 IMPORTANTE:
-Las alternativas no incluyen tráfico en tiempo real. OSRM no informa de accidentes, retenciones ni obras en esta versión. No utilices CargaEV como sustituto de un navegador homologado ni manipules el móvil mientras conduces.
+La recomendación usa únicamente distancia y duración estimada del servicio de rutas. El consumo se calcula según kilómetros y el consumo configurado. No incluye tráfico en tiempo real, accidentes, retenciones, desnivel ni temperatura.
 Los cargadores se consultan mediante datos comunitarios de OpenStreetMap; confirma siempre conectores, potencia, precio y disponibilidad.
+No utilices CargaEV como sustituto de un navegador homologado ni manipules el móvil mientras conduces.
