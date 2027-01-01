@@ -44,7 +44,7 @@ body.navigation-active #navigationHud{display:block}
 </style>
 </head>
 <body><div class="app">
-<header class="top"><div class="brand"><div class="logo">⚡ Carga<b>EV</b></div><div class="version">VERSIÓN 3.0 · PREVIEW</div></div><div class="car">CITROËN ë-C3 · PERFIL DE VEHÍCULO</div><div class="socrow"><div class="ring" id="ring"><strong id="socBig">--%</strong></div><div class="socinfo"><small>BATERÍA ACTUAL</small><h1 id="rangeBig">Autonomía estimada: -- km</h1><p id="statusLine">Modo manual · OBD2 pendiente</p></div></div></header>
+<header class="top"><div class="brand"><div class="logo">⚡ Carga<b>EV</b></div><div class="version">VERSIÓN 3.1 · PREVIEW</div></div><div class="car">CITROËN ë-C3 · PERFIL DE VEHÍCULO</div><div class="socrow"><div class="ring" id="ring"><strong id="socBig">--%</strong></div><div class="socinfo"><small>BATERÍA ACTUAL</small><h1 id="rangeBig">Autonomía estimada: -- km</h1><p id="statusLine">Modo manual · OBD2 pendiente</p></div></div></header>
 <main class="content">
 <nav class="tabs"><button class="tab active" data-tab="home"><span>⌂</span>Inicio</button><button class="tab" data-tab="trip"><span>➤</span>Viajes</button><button class="tab" data-tab="chargers"><span>⚡</span>Carga</button><button class="tab" data-tab="car"><span>🚘</span>Mi coche</button><button class="tab" data-tab="stats"><span>▥</span>Datos</button></nav>
 <section class="page active" id="home"><div class="card"><h2>Estado del vehículo</h2><div class="grid2"><div class="stat"><small>Capacidad configurada</small><strong id="capStat">44 kWh</strong></div><div class="stat"><small>Autonomía estimada</small><strong id="rangeStat">-- km</strong></div><div class="stat"><small>Consumo medio</small><strong id="consStat">16 kWh/100</strong></div><div class="stat"><small>Límite recomendado</small><strong id="limitStat">80 %</strong></div></div></div>
@@ -56,11 +56,11 @@ body.navigation-active #navigationHud{display:block}
 <div class="field"><label>Batería deseada al llegar (%)</label><input id="arrivalTarget" type="number" min="0" max="100" value="50"></div>
 <div class="field"><label>Tipo de recarga preferido</label><select id="chargePreference"><option value="balanced">Equilibrada</option><option value="fast">Rápida (priorizar potencia)</option><option value="slow">Lenta (priorizar AC)</option></select></div>
 </div>
-<button class="btn" id="planTrip">Calcular ruta y consumo</button><div class="notice" id="tripNotice"></div><div class="result" id="tripResult"></div><div id="routeAlternatives" class="result" style="display:none"></div><button class="btn" id="startNavigation" style="display:none;margin-top:12px">▶ Iniciar viaje</button><button class="smallbtn" id="toggleTripDetails" style="margin-top:10px">Ver detalles del recorrido</button><div id="tripSteps" class="muted hidden" style="margin-top:10px"></div></div><div class="card"><h2>Mapa del recorrido y cargadores</h2><div class="row" style="margin:0 0 9px"><button class="smallbtn" id="showRecommended">Paradas recomendadas</button><button class="smallbtn" id="showAllChargers">Ver todos</button><button class="smallbtn" id="expandMap">Ampliar mapa</button></div><div id="routeMap" class="mapbox"></div><p class="muted">La línea verde muestra la ruta calculada. Los marcadores ⚡ son puntos de recarga de OpenStreetMap cuando el servicio de consulta responde. Comprueba siempre conectores, potencia, precio y disponibilidad antes de salir.</p><div id="stopAdvice" class="result"></div></div></section>
+<button class="btn" id="planTrip">Calcular ruta y consumo</button><div class="notice" id="tripNotice"></div><div class="result" id="tripResult"></div><div id="routeAlternatives" class="result" style="display:none"></div><button class="btn" id="startNavigation" style="display:none;margin-top:12px">▶ Iniciar viaje</button><div id="externalNavigation" style="display:none;margin-top:10px"><p class="muted"><b>Continuar con tu navegador habitual</b><br>Abre el destino en la pantalla del coche mediante Android Auto.</p><div class="row"><button class="btn secondary" id="openGoogleMaps" type="button">Google Maps</button><button class="btn secondary" id="openWaze" type="button">Waze</button></div><p class="muted">Se envía el destino final. Las paradas de recarga se seleccionan y envían por separado. Comprueba la ruta antes de iniciar la marcha.</p></div><button class="smallbtn" id="toggleTripDetails" style="margin-top:10px">Ver detalles del recorrido</button><div id="tripSteps" class="muted hidden" style="margin-top:10px"></div></div><div class="card"><h2>Mapa del recorrido y cargadores</h2><div class="row" style="margin:0 0 9px"><button class="smallbtn" id="showRecommended">Paradas recomendadas</button><button class="smallbtn" id="showAllChargers">Ver todos</button><button class="smallbtn" id="expandMap">Ampliar mapa</button></div><div id="routeMap" class="mapbox"></div><p class="muted">La línea verde muestra la ruta calculada. Los marcadores ⚡ son puntos de recarga de OpenStreetMap cuando el servicio de consulta responde. Comprueba siempre conectores, potencia, precio y disponibilidad antes de salir.</p><div id="stopAdvice" class="result"></div></div></section>
 <section class="page" id="chargers"><div class="card"><h2>Encuentra puntos de carga</h2><p class="muted">Consulta estaciones en Open Charge Map. Los datos pueden estar incompletos o desactualizados; confirma siempre disponibilidad, conectores y precio con el operador.</p><div class="field"><label>Localidad, código postal o dirección</label><input id="chargeArea" placeholder="Ej. 17255 Begur o 08800 Vilanova i la Geltrú"></div><button class="btn" id="openChargers">Buscar cargadores en el mapa</button><div id="chargerLink" class="result"></div></div><div class="card"><h2>Red de recarga</h2><iframe class="mapbox" loading="lazy" src="https://map.openchargemap.io/?mode=embedded"></iframe><p class="muted">Mapa de Open Charge Map. La disponibilidad en tiempo real no está garantizada para todos los operadores.</p></div></section>
 <section class="page" id="car"><div class="card"><h2>Mi vehículo</h2><div class="field"><label>Modelo</label><input value="Citroën ë-C3" readonly></div><div class="row"><div class="field"><label>Capacidad de batería (kWh)</label><input id="capacity" type="number" min="1" value="44"></div><div class="field"><label>Consumo medio (kWh/100 km)</label><input id="consumption" type="number" min="1" step="0.1" value="16"></div></div><div class="row"><div class="field"><label>Límite habitual de carga (%)</label><input id="chargeLimit" type="number" min="50" max="100" value="80"></div><div class="field"><label>Potencia cargador casa (kW)</label><input id="homePower" type="number" min="1" step="0.1" value="3.7"></div></div><button class="btn" id="saveCar">Guardar configuración</button><p class="muted">Los 44 kWh son el valor de referencia que hemos usado en CargaEV; la capacidad útil real puede variar según versión y condiciones.</p></div><div class="card"><h2>Conexión OBD2</h2><span class="pill">Pendiente de adaptador</span><p class="muted">Todavía no hay conexión automática. Cuando elijas un adaptador compatible, añadiremos el emparejamiento Bluetooth y comprobaremos qué parámetros de batería expone realmente el ë-C3.</p></div></section>
 <section class="page" id="stats"><div class="card"><h2>Resumen de actividad</h2><div class="grid2"><div class="stat"><small>Viajes calculados</small><strong id="tripCount">0</strong></div><div class="stat"><small>Distancia planificada</small><strong id="kmTotal">0 km</strong></div><div class="stat"><small>Energía estimada</small><strong id="kwhTotal">0 kWh</strong></div><div class="stat"><small>Último consumo</small><strong id="lastConsumption">--</strong></div></div><p class="muted">Estadísticas locales de los viajes calculados en este dispositivo.</p><div id="history"></div><button class="btn secondary" id="clearHistory">Borrar historial</button></div></section>
-<div class="bottomnote">CargaEV 3.0 · Proyecto independiente · Estimaciones orientativas</div>
+<div class="bottomnote">CargaEV 3.1 · Proyecto independiente · Estimaciones orientativas</div>
 </main></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
@@ -131,7 +131,7 @@ async function applySelectedRoute(index,initial=false){
  setNavigationSteps(route);
  const km=route.distance/1000,minutes=route.duration/60,kwh=km*cfg.consumption/100,drop=kwh/cfg.capacity*100,arrival=soc-drop,need=arrival<reserve;
  lastRoute={km,kwh,minutes,soc,arrival,reserve};
- $('startNavigation').style.display='block';
+ $('startNavigation').style.display='block';$('externalNavigation').style.display='block';
  $('navigationSummary').textContent=`${km.toFixed(1)} km · ${fmtMinutes(minutes)} · Batería estimada ${arrival.toFixed(0)}% al llegar`;
  const result=$('tripResult');
  result.style.display='block';
@@ -347,6 +347,21 @@ document.addEventListener('click',function(ev){
   setTimeout(()=>leafletMap&&leafletMap.invalidateSize(),250);
  }
 });
+function externalDestination(){
+ if(!currentTripInputs||!currentTripInputs.b)return null;
+ const b=currentTripInputs.b;
+ return {lat:b.lat,lon:b.lon,name:b.name||'Destino'};
+}
+$('openGoogleMaps').onclick=()=>{
+ const d=externalDestination();if(!d)return alert('Primero calcula un viaje.');
+ const url=`https://www.google.com/maps/dir/?api=1&destination=${d.lat},${d.lon}&travelmode=driving`;
+ window.open(url,'_blank','noopener');
+};
+$('openWaze').onclick=()=>{
+ const d=externalDestination();if(!d)return alert('Primero calcula un viaje.');
+ const url=`https://waze.com/ul?ll=${d.lat}%2C${d.lon}&navigate=yes`;
+ window.open(url,'_blank','noopener');
+};
 $('showRecommended').onclick=()=>showChargerMarkers(routeChargersCache,false);
 $('showAllChargers').onclick=()=>showChargerMarkers(routeChargersCache,true);
 $('expandMap').onclick=()=>{let m=$('routeMap');m.classList.toggle('map-full');setTimeout(()=>leafletMap&&leafletMap.invalidateSize(),180)};

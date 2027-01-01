@@ -1,4 +1,4 @@
-CargaEV 3.0 · Recomendación inteligente de rutas
+CargaEV 3.1 · Recomendación inteligente de rutas
 
 NOVEDADES:
 - Compara hasta tres rutas si el servicio OSRM devuelve alternativas.
@@ -11,3 +11,9 @@ IMPORTANTE:
 La recomendación usa únicamente distancia y duración estimada del servicio de rutas. El consumo se calcula según kilómetros y el consumo configurado. No incluye tráfico en tiempo real, accidentes, retenciones, desnivel ni temperatura.
 Los cargadores se consultan mediante datos comunitarios de OpenStreetMap; confirma siempre conectores, potencia, precio y disponibilidad.
 No utilices CargaEV como sustituto de un navegador homologado ni manipules el móvil mientras conduces.
+
+
+NOVEDADES 3.1
+- Botones para abrir el destino final en Google Maps o Waze.
+- Requiere Android Auto configurado para mostrar el navegador compatible en la pantalla del vehículo.
+- Esta primera integración envía el destino final; no transfiere automáticamente todas las paradas de recarga.
