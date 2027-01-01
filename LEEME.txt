@@ -1,14 +1,9 @@
-CargaEV 2.5 · Seguimiento y orientación GPS experimental
+CargaEV 2.5.1 · Corrección de controles de navegación
 
-Novedades:
-- El marcador del móvil utiliza la dirección de marcha que facilita el GPS cuando está disponible.
-- Si el GPS no aporta rumbo, calcula una orientación aproximada a partir del desplazamiento entre posiciones.
-- Opción para activar o pausar el seguimiento automático del mapa.
-- Botón para recentrar en la posición actual.
+Corrección:
+- Los tres controles del panel de navegación usan ahora eventos delegados.
+- Seguir posición activa/pausa el seguimiento automático.
+- Centrar ahora recentra el mapa en la última posición GPS.
+- Volver a planificación detiene el seguimiento y sale del modo navegación.
 
-Limitaciones:
-- La orientación depende de que el dispositivo informe rumbo o de que haya movimiento suficiente; parado puede no conocerse.
-- El mapa sigue con norte arriba; el indicador del vehículo muestra el rumbo, no rota el mapa completo.
-- No incluye navegación giro a giro, voz ni tráfico en tiempo real.
-- Requiere HTTPS y permiso de ubicación. Mantener la app abierta; no se garantiza seguimiento en segundo plano.
-- Probar con el vehículo detenido y no manipular el móvil mientras se conduce.
+Mantiene las limitaciones GPS experimentales de la versión 2.5.
