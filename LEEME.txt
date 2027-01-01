@@ -1,9 +1,13 @@
-CargaEV 2.5.1 · Corrección de controles de navegación
+CargaEV 2.6 · Instrucciones visuales experimentales
 
-Corrección:
-- Los tres controles del panel de navegación usan ahora eventos delegados.
-- Seguir posición activa/pausa el seguimiento automático.
-- Centrar ahora recentra el mapa en la última posición GPS.
-- Volver a planificación detiene el seguimiento y sale del modo navegación.
+Novedades:
+- Extrae maniobras de los pasos de la ruta OSRM (cuando el servicio las proporciona).
+- Muestra una próxima maniobra y una distancia aproximada desde la última posición GPS.
+- Avanza a la siguiente maniobra al acercarse a la anterior.
 
-Mantiene las limitaciones GPS experimentales de la versión 2.5.
+Limitaciones importantes:
+- Es una ayuda visual experimental, NO un navegador giro a giro certificado.
+- La distancia a la maniobra se calcula en línea recta desde el GPS, no siguiendo la geometría exacta de la carretera; puede ser imprecisa.
+- El avance de maniobra se basa en proximidad y puede saltar o retrasarse.
+- No hay instrucciones por voz, detección de desvíos, recálculo ni tráfico en tiempo real.
+- No manipular el móvil mientras se conduce. Usar un navegador convencional para conducción real.
