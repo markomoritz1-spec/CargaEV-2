@@ -1,8 +1,14 @@
-CargaEV 2.3.1 - correccion de boton volver
+CargaEV 2.4 · GPS experimental en primer plano
 
-Correccion:
-- El boton «Volver a planificacion» ahora usa un listener delegado para responder aunque el panel de navegacion se inserte despues del codigo de inicializacion.
-- Se conserva el resto de funciones de CargaEV 2.3.
+Novedades:
+- Al pulsar «Iniciar viaje», solicita permiso de ubicación del navegador.
+- Muestra la posición del móvil sobre el mapa y la actualiza mientras la página permanece abierta.
+- Informa de la precisión aproximada y permite recentrar el mapa.
+- Al volver a planificación detiene el seguimiento GPS.
 
-Nota:
-Sigue siendo un modo de mapa a pantalla completa, no navegacion GPS giro a giro ni seguimiento en segundo plano.
+Requisitos y límites:
+- Abrir mediante HTTPS y conceder permiso de ubicación.
+- El GPS depende del dispositivo, cobertura y permisos.
+- Mantener la aplicación abierta y la pantalla activa para la prueba; no se garantiza seguimiento en segundo plano.
+- Esta versión NO incluye instrucciones giro a giro, orientación automática según rumbo, avisos por voz ni tráfico en tiempo real.
+- Probar la función con el vehículo detenido; no manipular el teléfono mientras se conduce.
