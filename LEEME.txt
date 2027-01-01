@@ -1,12 +1,12 @@
-CargaEV 2.7 · Panel de próxima maniobra plegable
+CargaEV 2.8 · Cabecera de navegación minimizable
 
 Novedades:
-- Panel de próxima maniobra con tres estados: completo, compacto y oculto.
-- Botón en la cabecera para alternar entre los estados.
-- El estado se mantiene durante la sesión de navegación actual.
-- La cabecera permanece disponible para volver a mostrar las indicaciones.
+- La tarjeta superior de navegación ahora puede minimizarse y ampliarse.
+- En modo minimizado queda una pequeña cabecera «CargaEV · Navegación» con un control para desplegarla.
+- El panel de próxima maniobra mantiene sus propios tres estados (completo, compacto y oculto).
+- Los controles GPS y volver a planificación permanecen dentro del panel desplegable.
 
 Limitaciones:
-- Las indicaciones siguen siendo experimentales y dependen de los pasos de la ruta calculada.
+- La navegación sigue siendo experimental y depende del GPS y del servicio de rutas.
 - No incluye voz, recálculo por desvío ni tráfico en tiempo real.
 - No manipular el móvil mientras se conduce.
