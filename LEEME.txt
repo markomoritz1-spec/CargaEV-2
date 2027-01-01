@@ -1,13 +1,12 @@
-CargaEV 2.6 · Instrucciones visuales experimentales
+CargaEV 2.7 · Panel de próxima maniobra plegable
 
 Novedades:
-- Extrae maniobras de los pasos de la ruta OSRM (cuando el servicio las proporciona).
-- Muestra una próxima maniobra y una distancia aproximada desde la última posición GPS.
-- Avanza a la siguiente maniobra al acercarse a la anterior.
+- Panel de próxima maniobra con tres estados: completo, compacto y oculto.
+- Botón en la cabecera para alternar entre los estados.
+- El estado se mantiene durante la sesión de navegación actual.
+- La cabecera permanece disponible para volver a mostrar las indicaciones.
 
-Limitaciones importantes:
-- Es una ayuda visual experimental, NO un navegador giro a giro certificado.
-- La distancia a la maniobra se calcula en línea recta desde el GPS, no siguiendo la geometría exacta de la carretera; puede ser imprecisa.
-- El avance de maniobra se basa en proximidad y puede saltar o retrasarse.
-- No hay instrucciones por voz, detección de desvíos, recálculo ni tráfico en tiempo real.
-- No manipular el móvil mientras se conduce. Usar un navegador convencional para conducción real.
+Limitaciones:
+- Las indicaciones siguen siendo experimentales y dependen de los pasos de la ruta calculada.
+- No incluye voz, recálculo por desvío ni tráfico en tiempo real.
+- No manipular el móvil mientras se conduce.
