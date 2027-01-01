@@ -4,11 +4,11 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#102b35"><meta name="description" content="Planificador de viajes y recargas para vehículos eléctricos">
 <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><title>CargaEV 2.4</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"><title>CargaEV 2.5</title>
 <style>
 :root{--ink:#142f38;--muted:#678087;--green:#00a879;--lime:#b9ed69;--bg:#edf3f2;--card:#fff;--line:#dce7e5;--nav:#102b35;--warn:#a85c08}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}.app{max-width:560px;margin:auto;min-height:100vh;padding-bottom:88px}.top{background:linear-gradient(145deg,#102b35,#174b4d);color:white;padding:22px 18px 20px;border-radius:0 0 26px 26px}.brand{display:flex;align-items:center;justify-content:space-between}.logo{font-size:21px;font-weight:850;letter-spacing:-.7px}.logo b{color:var(--lime)}.version{font-size:11px;color:#c6dedb;border:1px solid #47716f;border-radius:20px;padding:5px 9px}.car{font-size:12px;color:#b9d0ce;margin-top:8px}.socrow{display:flex;align-items:center;gap:18px;margin-top:22px}.ring{width:100px;height:100px;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--lime) 0deg,#42615f 0deg);position:relative;flex:none}.ring:before{content:"";position:absolute;inset:8px;border-radius:50%;background:#173d43}.ring strong{position:relative;font-size:25px}.socinfo{flex:1}.socinfo small{color:#b9d0ce}.socinfo h1{font-size:21px;margin:4px 0}.socinfo p{font-size:12px;color:#c6dedb;margin:0}.content{padding:16px}.tabs{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;background:white;padding:6px;border-radius:16px;box-shadow:0 4px 15px #143b3910;margin-bottom:15px}.tab{border:0;background:transparent;color:#60777a;padding:9px 2px;border-radius:11px;font-size:10px;font-weight:700}.tab span{display:block;font-size:19px;margin-bottom:4px}.tab.active{background:#e5f6ef;color:#087e5d}.page{display:none}.page.active{display:block}.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;margin-bottom:13px;box-shadow:0 4px 15px #163a3710}.card h2{font-size:16px;margin:0 0 12px}.muted{color:var(--muted);font-size:12px;line-height:1.45}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{background:#f2f8f6;border-radius:13px;padding:12px}.stat small{display:block;color:var(--muted);font-size:11px}.stat strong{font-size:20px;display:block;margin-top:5px}.field{margin:10px 0}.field label{display:block;font-size:12px;font-weight:700;color:#476167;margin-bottom:6px}.field input,.field select{width:100%;border:1px solid var(--line);border-radius:11px;padding:12px;background:#fbfdfc;color:var(--ink);font:inherit;font-size:15px}.row{display:flex;gap:9px}.row>*{flex:1;min-width:0}.btn{width:100%;border:0;border-radius:12px;padding:13px 15px;background:var(--green);color:white;font-weight:800;font-size:14px;cursor:pointer}.btn.secondary{background:#e8f4ef;color:#087e5d}.btn.dark{background:var(--nav)}.btn:disabled{opacity:.5}.result{background:#eaf7f0;border-radius:14px;padding:14px;margin-top:12px;display:none}.result strong{font-size:22px;color:#087e5d}.notice{font-size:12px;color:var(--warn);background:#fff5e8;border-radius:11px;padding:11px;margin-top:10px;display:none}.pill{display:inline-block;background:#e8f4ef;color:#087e5d;border-radius:20px;padding:5px 9px;font-size:11px;font-weight:700}.mapbox{height:520px;border:0;width:100%;border-radius:14px;background:#e7eeee;z-index:1}.leaflet-container{font:12px system-ui}.leaflet-popup-content{line-height:1.45}.map-full{height:78vh}.bottomnote{text-align:center;color:#8aa0a0;font-size:10px;padding:12px}.listitem{padding:11px 0;border-bottom:1px solid var(--line);font-size:13px}.listitem:last-child{border:0}.listitem b{display:block}.smallbtn{border:0;background:#eaf7f0;color:#087e5d;border-radius:9px;padding:8px 10px;font-weight:700}.progress{height:9px;background:#e2ece9;border-radius:20px;overflow:hidden;margin-top:9px}.progress i{display:block;height:100%;background:var(--green);width:50%}a{color:#087e5d}.hidden{display:none!important}
 
-/* CargaEV 2.4: modo navegación */
+/* CargaEV 2.5: modo navegación */
 body.navigation-active{overflow:hidden}
 body.navigation-active #routeMap{position:fixed!important;inset:0!important;width:100vw!important;height:100dvh!important;z-index:9998;border-radius:0!important;margin:0!important}
 #navigationHud{display:none;position:fixed;z-index:9999;top:12px;left:12px;right:12px;background:rgba(15,24,32,.94);color:#fff;border-radius:14px;padding:12px 14px;box-shadow:0 4px 20px #0005}
@@ -17,11 +17,13 @@ body.navigation-active #navigationHud{display:block}
 #navigationHud button{margin-top:8px}
 #navigationHud .nav-actions{display:flex;gap:8px;flex-wrap:wrap}
 #navigationHud .nav-status{font-size:12px;margin-top:5px;color:#bcebdc}
+#navigationHud .nav-actions button{flex:1;min-width:145px}
+.cev-direction{font-size:27px;line-height:30px;color:#fff;text-shadow:0 1px 5px #003b2b;transform-origin:50% 50%}
 
 </style>
 </head>
 <body><div class="app">
-<header class="top"><div class="brand"><div class="logo">⚡ Carga<b>EV</b></div><div class="version">VERSIÓN 2.4 · PREVIEW</div></div><div class="car">CITROËN ë-C3 · PERFIL DE VEHÍCULO</div><div class="socrow"><div class="ring" id="ring"><strong id="socBig">--%</strong></div><div class="socinfo"><small>BATERÍA ACTUAL</small><h1 id="rangeBig">Autonomía estimada: -- km</h1><p id="statusLine">Modo manual · OBD2 pendiente</p></div></div></header>
+<header class="top"><div class="brand"><div class="logo">⚡ Carga<b>EV</b></div><div class="version">VERSIÓN 2.5 · PREVIEW</div></div><div class="car">CITROËN ë-C3 · PERFIL DE VEHÍCULO</div><div class="socrow"><div class="ring" id="ring"><strong id="socBig">--%</strong></div><div class="socinfo"><small>BATERÍA ACTUAL</small><h1 id="rangeBig">Autonomía estimada: -- km</h1><p id="statusLine">Modo manual · OBD2 pendiente</p></div></div></header>
 <main class="content">
 <nav class="tabs"><button class="tab active" data-tab="home"><span>⌂</span>Inicio</button><button class="tab" data-tab="trip"><span>➤</span>Viajes</button><button class="tab" data-tab="chargers"><span>⚡</span>Carga</button><button class="tab" data-tab="car"><span>🚘</span>Mi coche</button><button class="tab" data-tab="stats"><span>▥</span>Datos</button></nav>
 <section class="page active" id="home"><div class="card"><h2>Estado del vehículo</h2><div class="grid2"><div class="stat"><small>Capacidad configurada</small><strong id="capStat">44 kWh</strong></div><div class="stat"><small>Autonomía estimada</small><strong id="rangeStat">-- km</strong></div><div class="stat"><small>Consumo medio</small><strong id="consStat">16 kWh/100</strong></div><div class="stat"><small>Límite recomendado</small><strong id="limitStat">80 %</strong></div></div></div>
@@ -37,11 +39,11 @@ body.navigation-active #navigationHud{display:block}
 <section class="page" id="chargers"><div class="card"><h2>Encuentra puntos de carga</h2><p class="muted">Consulta estaciones en Open Charge Map. Los datos pueden estar incompletos o desactualizados; confirma siempre disponibilidad, conectores y precio con el operador.</p><div class="field"><label>Localidad, código postal o dirección</label><input id="chargeArea" placeholder="Ej. 17255 Begur o 08800 Vilanova i la Geltrú"></div><button class="btn" id="openChargers">Buscar cargadores en el mapa</button><div id="chargerLink" class="result"></div></div><div class="card"><h2>Red de recarga</h2><iframe class="mapbox" loading="lazy" src="https://map.openchargemap.io/?mode=embedded"></iframe><p class="muted">Mapa de Open Charge Map. La disponibilidad en tiempo real no está garantizada para todos los operadores.</p></div></section>
 <section class="page" id="car"><div class="card"><h2>Mi vehículo</h2><div class="field"><label>Modelo</label><input value="Citroën ë-C3" readonly></div><div class="row"><div class="field"><label>Capacidad de batería (kWh)</label><input id="capacity" type="number" min="1" value="44"></div><div class="field"><label>Consumo medio (kWh/100 km)</label><input id="consumption" type="number" min="1" step="0.1" value="16"></div></div><div class="row"><div class="field"><label>Límite habitual de carga (%)</label><input id="chargeLimit" type="number" min="50" max="100" value="80"></div><div class="field"><label>Potencia cargador casa (kW)</label><input id="homePower" type="number" min="1" step="0.1" value="3.7"></div></div><button class="btn" id="saveCar">Guardar configuración</button><p class="muted">Los 44 kWh son el valor de referencia que hemos usado en CargaEV; la capacidad útil real puede variar según versión y condiciones.</p></div><div class="card"><h2>Conexión OBD2</h2><span class="pill">Pendiente de adaptador</span><p class="muted">Todavía no hay conexión automática. Cuando elijas un adaptador compatible, añadiremos el emparejamiento Bluetooth y comprobaremos qué parámetros de batería expone realmente el ë-C3.</p></div></section>
 <section class="page" id="stats"><div class="card"><h2>Resumen de actividad</h2><div class="grid2"><div class="stat"><small>Viajes calculados</small><strong id="tripCount">0</strong></div><div class="stat"><small>Distancia planificada</small><strong id="kmTotal">0 km</strong></div><div class="stat"><small>Energía estimada</small><strong id="kwhTotal">0 kWh</strong></div><div class="stat"><small>Último consumo</small><strong id="lastConsumption">--</strong></div></div><p class="muted">Estadísticas locales de los viajes calculados en este dispositivo.</p><div id="history"></div><button class="btn secondary" id="clearHistory">Borrar historial</button></div></section>
-<div class="bottomnote">CargaEV 2.4 · Proyecto independiente · Estimaciones orientativas</div>
+<div class="bottomnote">CargaEV 2.5 · Proyecto independiente · Estimaciones orientativas</div>
 </main></div>
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <script>
-const $=id=>document.getElementById(id);const defaults={capacity:44,consumption:16,chargeLimit:80,homePower:3.7,soc:65};let cfg={...defaults,...JSON.parse(localStorage.getItem('cev_cfg')||'{}')};let history=JSON.parse(localStorage.getItem('cev_history')||'[]');let lastRoute=null;let routeLayer=null;let chargerLayer=null;let leafletMap=null;let gpsWatchId=null;let vehicleMarker=null;let lastGpsPosition=null;
+const $=id=>document.getElementById(id);const defaults={capacity:44,consumption:16,chargeLimit:80,homePower:3.7,soc:65};let cfg={...defaults,...JSON.parse(localStorage.getItem('cev_cfg')||'{}')};let history=JSON.parse(localStorage.getItem('cev_history')||'[]');let lastRoute=null;let routeLayer=null;let chargerLayer=null;let leafletMap=null;let gpsWatchId=null;let vehicleMarker=null;let lastGpsPosition=null;let previousGpsPosition=null;let followGps=true;
 function saveCfg(){localStorage.setItem('cev_cfg',JSON.stringify(cfg));updateUI()}
 function updateUI(){ $('capacity').value=cfg.capacity;$('consumption').value=cfg.consumption;$('chargeLimit').value=cfg.chargeLimit;$('homePower').value=cfg.homePower;$('socInput').value=cfg.soc;$('socBig').textContent=cfg.soc+'%';$('ring').style.background=`conic-gradient(var(--lime) ${cfg.soc*3.6}deg,#42615f 0deg)`;let range=Math.round(cfg.soc/100*cfg.capacity/(cfg.consumption/100));$('rangeBig').textContent='Autonomía estimada: '+range+' km';$('rangeStat').textContent=range+' km';$('capStat').textContent=cfg.capacity+' kWh';$('consStat').textContent=cfg.consumption+' kWh/100';$('limitStat').textContent=cfg.chargeLimit+' %';$('statusLine').textContent='Modo manual · OBD2 pendiente';renderHistory()}
 function num(id){return Number($(id).value)}
@@ -104,20 +106,37 @@ $('planTrip').onclick=async()=>{
   $('tripSteps').textContent=`Origen: ${a.name} · Destino: ${b.name} · ${chargers.length} posibles puntos de recarga próximos al recorrido. Se muestran cinco inicialmente para despejar el mapa.`;renderHistory();
  }catch(e){$('tripSteps').textContent='';notice.textContent=e.message+' Comprueba la conexión e inténtalo de nuevo.';notice.style.display='block'}
 };
+function gpsBearing(a,b){
+ const rad=x=>x*Math.PI/180,deg=x=>x*180/Math.PI;
+ const lat1=rad(a[0]),lat2=rad(b[0]),dlon=rad(b[1]-a[1]);
+ const y=Math.sin(dlon)*Math.cos(lat2);
+ const x=Math.cos(lat1)*Math.sin(lat2)-Math.sin(lat1)*Math.cos(lat2)*Math.cos(dlon);
+ return (deg(Math.atan2(y,x))+360)%360;
+}
 function updateVehiclePosition(pos){
  const lat=pos.coords.latitude,lon=pos.coords.longitude;
- lastGpsPosition=[lat,lon];
- const accuracy=Math.round(pos.coords.accuracy||0);
+ const current=[lat,lon],accuracy=Math.round(pos.coords.accuracy||0);
+ let heading=Number.isFinite(pos.coords.heading)&&pos.coords.heading>=0?pos.coords.heading:null;
+ if(heading===null&&previousGpsPosition&&accuracy<=35){
+  const moved=leafletMap?leafletMap.distance(previousGpsPosition,current):0;
+  if(moved>5)heading=gpsBearing(previousGpsPosition,current);
+ }
+ previousGpsPosition=current;lastGpsPosition=current;
  if(!leafletMap)return;
  if(!vehicleMarker){
-  const vehicleIcon=L.divIcon({className:'',html:'<div style="width:22px;height:22px;border:4px solid white;border-radius:50%;background:#087e5d;box-shadow:0 1px 8px #0008"></div>',iconSize:[30,30],iconAnchor:[15,15]});
-  vehicleMarker=L.marker(lastGpsPosition,{icon:vehicleIcon,zIndexOffset:1000}).addTo(leafletMap).bindPopup('Tu posición GPS');
- }else vehicleMarker.setLatLng(lastGpsPosition);
+  const vehicleIcon=L.divIcon({className:'',html:'<div id="cevDirectionArrow" class="cev-direction">▲</div>',iconSize:[34,34],iconAnchor:[17,17]});
+  vehicleMarker=L.marker(current,{icon:vehicleIcon,zIndexOffset:1000}).addTo(leafletMap).bindPopup('Tu posición GPS');
+ }else vehicleMarker.setLatLng(current);
+ const arrow=document.getElementById('cevDirectionArrow');
+ if(arrow&&heading!==null)arrow.style.transform=`rotate(${heading}deg)`;
  $('gpsStatus').textContent=`GPS activo · precisión aproximada ${accuracy} m`;
+ $('headingStatus').textContent=heading===null?'Rumbo: esperando movimiento para orientarse':`Rumbo GPS aproximado: ${Math.round(heading)}°`;
+ if(followGps&&accuracy<=50)leafletMap.panTo(current,{animate:true,duration:.35});
 }
 function stopGpsTracking(){
  if(gpsWatchId!==null&&navigator.geolocation){navigator.geolocation.clearWatch(gpsWatchId);gpsWatchId=null;}
  $('gpsStatus').textContent='GPS detenido';
+ $('headingStatus').textContent='Rumbo detenido';
 }
 $('startNavigation').onclick=()=>{
  document.body.classList.add('navigation-active');
@@ -135,8 +154,13 @@ $('startNavigation').onclick=()=>{
  },{enableHighAccuracy:true,maximumAge:3000,timeout:15000});
 };
 $('recenterGps').onclick=()=>{
- if(lastGpsPosition&&leafletMap)leafletMap.setView(lastGpsPosition,16);
+ if(lastGpsPosition&&leafletMap){followGps=true;$('followGps').textContent='Seguir posición: sí';leafletMap.setView(lastGpsPosition,16);}
  else $('gpsStatus').textContent='Aún no tenemos una posición GPS.';
+};
+$('followGps').onclick=()=>{
+ followGps=!followGps;
+ $('followGps').textContent='Seguir posición: '+(followGps?'sí':'no');
+ if(followGps&&lastGpsPosition&&leafletMap)leafletMap.panTo(lastGpsPosition);
 };
 document.addEventListener('click',function(ev){
  const exitButton=ev.target.closest('#exitNavigation');
@@ -154,5 +178,5 @@ $('toggleTripDetails').onclick=()=>{let d=$('tripSteps');d.classList.toggle('hid
 $('openChargers').onclick=()=>{let q=$('chargeArea').value.trim();let url=q?'https://map.openchargemap.io/?mode=map&showpopup=true&query='+encodeURIComponent(q):'https://map.openchargemap.io/?mode=map';$('chargerLink').style.display='block';$('chargerLink').innerHTML=`<a href="${url}" target="_blank" rel="noopener">Abrir mapa de cargadores en una pestaña nueva ↗</a>`};
 function renderHistory(){let km=history.reduce((s,x)=>s+x.km,0),kwh=history.reduce((s,x)=>s+x.kwh,0);$('tripCount').textContent=history.length;$('kmTotal').textContent=km.toFixed(0)+' km';$('kwhTotal').textContent=kwh.toFixed(1)+' kWh';$('lastConsumption').textContent=history.length?(history[0].kwh/history[0].km*100).toFixed(1)+' kWh/100':'--';$('history').innerHTML=history.length?history.slice(0,8).map(x=>`<div class="listitem"><b>${x.km.toFixed(1)} km · ${x.kwh.toFixed(1)} kWh</b><span class="muted">${x.date} · llegada estimada ${x.arrival.toFixed(0)}%</span></div>`).join(''):'<p class="muted">Todavía no hay viajes calculados.</p>'}
 $('clearHistory').onclick=()=>{if(confirm('¿Borrar todo el historial local?')){history=[];localStorage.removeItem('cev_history');renderHistory()}};updateUI();if('serviceWorker'in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('./sw.js').catch(()=>{});
-</script><div id="navigationHud"><div style="font-weight:700;font-size:17px">🧭 CargaEV · Navegación</div><div class="navsmall" id="navigationSummary">Ruta preparada</div><div class="nav-status" id="gpsStatus">GPS sin iniciar</div><div class="nav-actions"><button class="smallbtn" id="recenterGps">Centrar en mi posición</button><button class="smallbtn" id="exitNavigation">Volver a planificación</button></div></div>
+</script><div id="navigationHud"><div style="font-weight:700;font-size:17px">🧭 CargaEV · Navegación</div><div class="navsmall" id="navigationSummary">Ruta preparada</div><div class="nav-status" id="gpsStatus">GPS sin iniciar</div><div class="nav-status" id="headingStatus">Rumbo pendiente de movimiento</div><div class="nav-actions"><button class="smallbtn" id="followGps">Seguir posición: sí</button><button class="smallbtn" id="recenterGps">Centrar ahora</button><button class="smallbtn" id="exitNavigation">Volver a planificación</button></div></div>
 </body></html>
